@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of North Carolina
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of North Carolina, United States, which global-law reads at `united-states/north-carolina-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of North Carolina, United States, which global-law reads at `united-states/north-carolina/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of North Carolina in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 37,720 decisions from 1969-06-18 to the end of the source (N.C. App., S.E.2d).
